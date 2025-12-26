@@ -1,0 +1,9 @@
+streamlit
+pandas
+spacy
+pymupdf
+fpdf
+pytest
+sentence-transformers
+fuzzywuzzy
+python-Levenshtein
